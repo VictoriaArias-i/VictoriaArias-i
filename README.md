@@ -19,7 +19,7 @@ En programación ya he desarrollado distintos proyectos:
 
 ---
 
-## Proyectos
+## Proyectos personales
 
 | Proyecto | Qué es |
 |---|---|
