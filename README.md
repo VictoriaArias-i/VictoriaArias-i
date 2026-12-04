@@ -23,9 +23,11 @@ En programación ya he desarrollado distintos proyectos:
 
 | Proyecto | Qué es |
 |---|---|
-| [**Trad_NDS_T**](https://github.com/VictoriaArias-i/Trad_NDS_T) | Códigos en Python para traducir un juego de DS |
 | [**ascii-animation**](https://github.com/VictoriaArias-i/ascii-animation) | Mi dibujo animado en ASCII: mano saludando, parpadeo y pelo (la animación de arriba) |
 | [**Portafolio_26_27**](https://github.com/VictoriaArias-i/Portafolio_26_27) | Portafolio de dibujo y codigo en proceso del año 2026 - 2027 |
+| [**Trad_NDS_T**](https://github.com/VictoriaArias-i/Trad_NDS_T) | Códigos en Python para traducir un juego de DS |
+| [**Trad_PSP_B**](https://github.com/VictoriaArias-i/Trad_PSP_B) | Códigos en Python para traducir un juego de PSP |
+
 
 ## Stack
 
